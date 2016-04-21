@@ -2,6 +2,7 @@
 <br />
 0. [awesome-react](https://github.com/enaqx/awesome-react)--包括万象的react资源，虽然有些过时，但是不乏经典，可以从这里窥探一下整个React的生态圈(注：awesome是一个系列，你可以针对其搜到各个领域知识的awesome资源)
 
+<br />
 
 ##经典文摘
 <br />
