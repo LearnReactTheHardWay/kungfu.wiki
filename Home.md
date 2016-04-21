@@ -6,7 +6,6 @@
 ****
 
 ##经典文摘
-<br />
 1. 送给那些从Reflux转到Redux的童鞋：[react-reflux-to-redux](http://engineering.wework.com/process/2015/10/01/react-reflux-to-redux/)
 
 2. 一份[2016 React Best Practice](https://blog.risingstack.com/react-js-best-practices-for-2016/)供参考！
